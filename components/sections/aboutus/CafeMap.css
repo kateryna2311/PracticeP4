@@ -1,0 +1,19 @@
+
+.map-container-wrapper {
+    max-width: 800px; 
+    margin: 50px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    border-radius: 8px;
+    overflow: hidden; 
+}
+
+.cafe-map {
+    height: 400px; 
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .cafe-map {
+        height: 300px; 
+    }
+}

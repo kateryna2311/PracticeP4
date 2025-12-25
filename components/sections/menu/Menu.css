@@ -1,0 +1,123 @@
+
+.container {
+    padding-top: 0%;
+    padding-left: 5%;
+    padding-right: 5%;
+    max-width: 100%;
+    max-height: 100%;
+}
+.menu-heading {
+    color: whitesmoke;
+    padding: 0px;
+    margin: 0%;
+    font-family: 'Lobster', cursive;
+    font-weight: 500;
+    font-size: 30px;
+    text-align: center;
+    text-shadow: 2px 0.5px rgb(0, 0, 0);
+}
+
+.section-header {
+    text-align: center;
+    padding: 20px;
+    color: rgb(248, 242, 242);
+    font-family: 'Pacifico', cursive;
+    font-size: 50px;
+    line-height: 60px;
+    letter-spacing: 3px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+th, td {
+    text-align: left;
+    padding: 15px;
+    font-family: 'Pacifico', cursive;
+    font-size: 20px;
+}
+td {
+    color: whitesmoke;
+}
+th {
+    text-shadow: 1px 1px whitesmoke;
+    font-size: 25px;
+}
+.tr-header {
+    background-color: rgb(194, 190, 190);
+    color: black;
+    text-shadow: 2px white;
+    
+}
+
+tr:hover {
+    background-color: rgb(194, 190, 190);
+}
+td:hover {
+    color: black;
+}
+.text-left {
+    color: whitesmoke;
+    font-family: 'Pacifico', cursive;
+    font-size: 20px;
+}
+.menu-section {
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 30px;
+}
+
+
+@media (max-width: 600px) {
+  .container {
+    padding-left: 3%;
+    padding-right: 3%;
+  }
+
+  .menu-heading h1 {
+    font-size: 42px;           
+  }
+
+  .section-header {
+    font-size: 36px;           
+    line-height: 1.2;
+    padding: 15px 10px;
+  }
+
+  table {
+    font-size: 16px;         
+  }
+
+  th, td {
+    padding: 10px 6px;      
+    font-size: 15px;
+  }
+
+  th {
+    font-size: 17px;
+  }
+
+  .responsive-table {
+    overflow-x: auto;          
+    -webkit-overflow-scrolling: touch; 
+    margin-bottom: 30px;
+    border-radius: 4px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.6);
+  }
+
+  table {
+    min-width: 600px;       
+  }
+
+  .tr-header {
+    background-color: rgb(194, 190, 190) !important;
+    color: #1a1717 !important;
+  }
+
+  tr:hover {
+    background-color: rgb(194, 190, 190);
+  }
+}
+
